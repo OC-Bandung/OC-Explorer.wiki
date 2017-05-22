@@ -20,3 +20,7 @@ Stylesheet link for HTML
 Color tool useful for choosing color: [https://material.io/guidelines/style/color.html#color-color-tool](https://material.io/guidelines/style/color.html#color-color-tool)
 
 Color combination generator: [https://material.io/color/#!/?view.left=0&view.right=1](https://material.io/color/#!/?view.left=0&view.right=1)
+
+#### Typography
+
+Typography demo page and examples https://material.io/components/web/catalog/typography/
